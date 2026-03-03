@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de Tâches - Tableau de Bord</title>
+    <meta name="description" content="Tableau de bord interactif pour la gestion des tâches et des projets.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Tableau de Bord des Tâches</h1>
+            <p>Visualisez et gérez l'avancement de vos projets en temps réel.</p>
+        </header>
+        <section class="controls">
+            <div class="search-box">
+                <label for="searchTask">Rechercher une tâche :</label>
+                <input type="text" id="searchTask" placeholder="Entrez le nom d'une tâche...">
+            </div>
+            <div class="filter-box">
+                <label for="filterProject">Filtrer par projet :</label>
+                <select id="filterProject">
+                    <option value="all">Tous les projets</option>
+                    <!-- options seront générées dynamiquement -->
+                </select>
+            </div>
+        </section>
+        <main class="table-container">
+            <table id="taskTable">
+                <thead>
+                    <tr>
+                        <th>Nom de la tâche</th>
+                        <th>Projet</th>
+                        <th>Priorité</th>
+                        <th>Raison du blocage</th>
+                    </tr>
+                </thead>
+                <tbody id="taskBody">
+                    <!--  ligne générée dynamiquement -->
+                </tbody>
+            </table>
+            <div id="noResults" class="hidden">
+                Aucune tâche ne correspond à vos critères.
+            </div>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
